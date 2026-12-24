@@ -65,8 +65,9 @@ void registerFunctions()
 
 /*
  * is_transpose - This helper function checks if B is the transpose of
- *     A. You can check the correctness of your transpose by calling
- *     it before returning from the transpose function.
+ *     A. Do not call it inside a transpose function. Part B forbids
+ *     helper calls, and the extra matrix reads would count in the trace.
+ *     tracegen already validates the result after the end marker.
  */
 int is_transpose(int M, int N, int A[N][M], int B[M][N])
 {
