@@ -59,8 +59,9 @@ void registerFunctions()
 
 /*
  * is_mul - This helper function checks if C is the product of A and B.
- *     You can check the correctness of your multiply by calling it
- *     before returning from the multiply function.
+ *     Do not call it inside a multiply function. Part C forbids helper
+ *     calls, and recomputing the product would count in the trace.
+ *     tracegen-mul already validates the result after the end marker.
  */
 int is_mul(int M, int N, int A[N][M], int B[M][N], int C[N][N])
 {
